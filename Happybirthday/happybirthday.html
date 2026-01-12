@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ffe4ec, #fff3e0);
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background: #fffaf5;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 380px;
+    margin: auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #ff6f91;
+}
+
+button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    background: #ffb7c5;
+    color: #5a2a2a;
+}
+
+button:hover {
+    background: #ffa3b5;
+}
+
+#letter {
+    display: none;
+    margin-top: 15px;
+    background: #fff0f5;
+    padding: 15px;
+    border-radius: 12px;
+    color: #444;
+}
+
+footer {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🎉 Happy Birthday 🎂</h1>
+    <p>สำหรับสุดหล่อที่ชื่ออินทัช 💕</p>
+
+    <button onclick="showLetter()">💌 เปิดจดหมายหน่อยยยย</button>
+    <button onclick="playMusic()">🎵 เปิดเพลง</button>
+
+    <div id="letter">
+        <h3>ถึง สุดหล่ออ ❤️</h3>
+        <p>
+            HAPPY BIRTHDAY (12 JAN) 🤍
+            วันนี้คนเก่งเติบโตขึ้นมาอีกปีแล้วนะ
+            ขอให้อินมีความสุขมากๆน้าาา คิดสิ่งใดก็ขอให้สมปรารถนา
+            เป็นคนน่ารักเป็นอินกมตลอดไป ขอให้ชีวิตอินมีแต่รอยยิ้มในทุกๆวัน
+            ขอให้อินเจอคนที่ดีแล้วก้หวังดีกับอิน
+            คุณจะอยู่ข้างๆอินเสมอนะ
+        </p>
+        <p>ชอบคุณ 💗</p>
+    </div>
+
+    <audio id="music">
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <footer>Made with L💕VE</footer>
+</div>
+
+<script>
+function showLetter() {
+    document.getElementById("letter").style.display = "block";
+}
+
+function playMusic() {
+    document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
